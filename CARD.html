@@ -1,0 +1,78 @@
+	<!DOCTYPE html>
+	<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Card</title>
+	</head>
+
+		<style>
+
+			body{
+				font-family: verdana;
+				font-weight: bold;
+				font-size: 15px;
+			}
+
+			.container{
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				padding: 20px;
+				background: linear-gradient(45deg, cornflowerblue, lightblue, lightgreen ); ;
+				width: 400px;
+				margin: 50px auto;
+				border-radius: 7px;
+				border-bottom: 4px solid rgb(56, 129, 220);
+				transition: 1s;
+			}
+
+			.container:hover{
+				box-shadow: -10px 20px 10px   rgba(0, 0, 0, 0.10);
+				color: #b50303;
+			}
+
+			h2,h3{
+				text-transform: capitalize;
+				opacity: 75%;
+			}
+
+			h3{
+				margin-left: 30px;
+			}
+
+			p{
+				color: #515252;
+				text-transform: capitalize;
+				margin-left: 15px;
+			}
+
+			.descript{
+				margin-left: 35px;
+				
+			}
+
+			.image{
+				margin-right: 20px;
+				width: 150px;
+				border-radius: 10px;
+				border: 3px solid rgb(224, 250, 254);
+			}
+			
+		</style>
+	<body>
+		<div class="container">
+		  <img class="image" src="IMAGES/Mr_kay01.jpg" width="150px">
+			<br>
+			
+
+			<div class="descript">
+				<h2>Titus shunom</h2>
+				<p>frontend developer</p>
+				<h3>ib, nigeria</h3>
+
+			</div>
+
+		</div>
+	</body>
+	</html>
